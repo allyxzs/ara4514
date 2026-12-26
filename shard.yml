@@ -1,0 +1,10 @@
+name: ara4514
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cards & Decks Curator — cards & decks curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4514, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4514:
+    main: src/main.cr

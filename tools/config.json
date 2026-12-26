@@ -1,0 +1,33 @@
+{
+ "n": 4514,
+ "name": "Cards & Decks Curator",
+ "function": "cards & decks curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#2ea043",
+ "layout": "rail",
+ "port": 45140,
+ "defaults": [
+  34.0,
+  8.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  25.5,
+  3.19,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (card sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"34\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(-12 54 70)\" fill=\"none\" stroke=\"#2ea043\" stroke-width=\"6\"/><rect x=\"46\" y=\"20\" width=\"52\" height=\"72\" rx=\"8\" transform=\"rotate(10 72 56)\" fill=\"#2ea043\" opacity=\".28\" stroke=\"#2ea043\" stroke-width=\"6\"/><path d=\"M72 38 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2 Z\" fill=\"#2ea043\"/></svg>"
+}
